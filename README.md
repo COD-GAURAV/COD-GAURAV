@@ -33,8 +33,8 @@
 
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/gaurav-kumar-23093532a/)
-[![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram)]([https://instagram.com/your-handle](https://www.instagram.com/singa_puriya/?next=%2F))
-[![Email](https://img.shields.io/badge/Email-me-blue?logo=gmail)](mailto:https://mail.google.com/mail/u/0/#inbox)
+[![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram)]([https://instagram.com/singa_puriya])
+[![Email](https://img.shields.io/badge/Email-me-blue?logo=gmail)](mailto:yash35981@gmail.com)
 
 ---
 
