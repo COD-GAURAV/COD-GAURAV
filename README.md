@@ -16,7 +16,7 @@
 | Project | Description | Live Demo |
 |----------|--------------|------------|
 | 🎵 **Music App** | A responsive web music player with search, favorites & volume control | [Live](https://cod-gaurav.github.io/MUSIC-APP/) |
-| 💬 **Quote Generator** | Random quotes using APIs | Coming soon 🚀 |
+| 💬 **Quote Generator** | Random quotes using APIs | [Live](https://cod-gaurav.github.io/QUOTE-GENERATOR/) |
 | 📚 **Portfolio Website** | Personal responsive portfolio with animations | In progress |
 
 ---
@@ -33,8 +33,8 @@
 
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/gaurav-kumar-23093532a/)
-[![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram)]([https://instagram.com/singa_puriya])
-[![Email](https://img.shields.io/badge/Email-me-blue?logo=gmail)](mailto:yash35981@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-pink?logo=instagram)]([https://www.instagram.com/singa_puriya/?next=%2F])
+[![Email](https://img.shields.io/badge/Email-me-blue?logo=gmail)](mailto:yash36981@gmail.com)
 
 ---
 
